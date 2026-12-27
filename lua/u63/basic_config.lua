@@ -55,7 +55,9 @@ local function setup_vim_opts()
   vim.o.pumheight = 8
   vim.o.pumblend = 16
 
-  vim.o.exrc = true -- local vimrc
+  vim.o.exrc = true     -- local vimrc
+
+  vim.o.undofile = true -- persistent undo
 end
 
 ---Set <Space> as the leader key.
