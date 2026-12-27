@@ -46,6 +46,7 @@ local function setup_vim_opts()
   }
   vim.o.list = true
   vim.o.splitright = true
+  vim.o.splitbelow = true
   vim.o.termguicolors = true
   vim.o.showmode = false
   vim.o.linebreak = true
@@ -54,6 +55,9 @@ local function setup_vim_opts()
   vim.o.breakindentopt = 'sbr'
   vim.o.pumheight = 8
   vim.o.pumblend = 16
+  vim.o.scrolloff = 1
+  vim.o.sidescrolloff = 5
+  vim.o.winborder = 'rounded'
 
   vim.o.exrc = true     -- local vimrc
 
