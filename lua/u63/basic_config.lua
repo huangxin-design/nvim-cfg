@@ -25,8 +25,9 @@ local function setup_vim_opts()
   vim.o.infercase = true
 
   -- Default indent options
-  vim.o.softtabstop = 4
-  vim.o.shiftwidth = 4
+  vim.o.softtabstop = 0
+  vim.o.shiftwidth = 0
+  vim.o.tabstop = 2
   vim.o.expandtab = true
 
   vim.o.spelloptions = 'camel'
