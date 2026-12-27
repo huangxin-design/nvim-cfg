@@ -38,6 +38,7 @@ local function setup_vim_opts()
   -- UI options
   vim.o.number = true
   vim.o.hlsearch = false
+  vim.o.signcolumn = 'yes'
   vim.opt.listchars = {
     tab = '..',
     nbsp = '+',
