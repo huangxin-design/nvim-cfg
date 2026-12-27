@@ -47,7 +47,6 @@ local function setup_vim_opts()
   vim.o.list = true
   vim.o.splitright = true
   vim.o.splitbelow = true
-  vim.o.termguicolors = true
   vim.o.showmode = false
   vim.o.linebreak = true
   vim.o.showbreak = '↳'
