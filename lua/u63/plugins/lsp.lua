@@ -24,6 +24,18 @@ local function lsp_setup_buf_formatting(bufnr, client_id)
   end, { buffer = bufnr })
 end
 
+vim.diagnostic.config({
+  virtual_text = true,
+  signs = {
+    text = {
+      [vim.diagnostic.severity.ERROR] = '●',
+      [vim.diagnostic.severity.WARN] = '●',
+      [vim.diagnostic.severity.INFO] = '●',
+      [vim.diagnostic.severity.HINT] = '●',
+    },
+  },
+})
+
 vim.api.nvim_create_autocmd('LspAttach', {
   group = vim.api.nvim_create_augroup('u63/lsp_attach', {}),
   callback = function(args)
