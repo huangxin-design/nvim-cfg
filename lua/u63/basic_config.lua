@@ -105,6 +105,9 @@ local function setup_goto_maps()
   set_goto_keymap('[Q', 'cfirst')
   set_goto_keymap(']<C-Q>', 'cnfile')
   set_goto_keymap('[<C-Q>', 'cpfile')
+  -- Quickfix history
+  set_goto_keymap(']h', 'cnewer')
+  set_goto_keymap('[h', 'colder')
 end
 
 ---Setup keymaps for toggling common options.
@@ -112,6 +115,13 @@ end
 local function setup_opt_toggle_maps()
   vim.keymap.set('n', 'yoh', function()
     vim.o.hlsearch = not vim.o.hlsearch
+  end)
+  vim.keymap.set('n', 'yoq', function()
+    if vim.fn.getqflist({ winid = 0 }).winid == 0 then
+      vim.cmd.copen()
+    else
+      vim.cmd.cclose()
+    end
   end)
   vim.keymap.set('n', 'yos', function()
     vim.o.spell = not vim.o.spell
